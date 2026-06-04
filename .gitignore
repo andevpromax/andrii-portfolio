@@ -38,4 +38,10 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
+
+# ai tools
+AGENTS.md
+CLAUDE.md
+.copilot
+.cursor
 next-env.d.ts
